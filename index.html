@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Manisha ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+    color: #4a1c2b;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 2.8em;
+    margin-top: 30px;
+}
+
+/* IMAGE ROW STYLING */
+.image-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.image-row img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.image-row img:hover {
+    transform: scale(1.05);
+}
+
+/* LETTER SECTION */
+.letter {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 30px;
+    line-height: 1.7;
+    font-size: 1.05em;
+}
+
+.message {
+    margin-top: 40px;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.buttons {
+    margin-top: 20px;
+    position: relative;
+}
+
+button {
+    font-size: 1.1em;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background: #ccc;
+    position: absolute;
+}
+
+footer {
+    margin: 40px 0;
+    font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 AUDIO -->
+<audio id="bgMusic" loop>
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>Manisha ❤️</h1>
+
+    <div class="image-row">
+        <img src="1.jpg" alt="Photo 1">
+        <img src="2.jpg" alt="Photo 2">
+        <img src="3.jpg" alt="Photo 3">
+        <img src="4.jpg" alt="Photo 4">
+    </div>
+
+    <div class="letter">
+        <p>Dear Manisha,</p>
+
+        <p>
+        You are not only my sister, but also one of the most important
+        people in my life.
+        </p>
+
+        <p>
+        Thank you for always supporting me, making me laugh,
+        and being there whenever I need someone.
+        </p>
+
+        <p>
+        I’m really lucky to have a sister like you.
+        No matter where life takes us, you will always
+        have a special place in my heart.
+        </p>
+
+        <p>
+        Stay happy, stay strong, and keep shining.
+        </p>
+
+        <p>
+        With love,<br>
+        <strong>Your Brother Manish ❤️</strong>
+        </p>
+    </div>
+
+    <div class="message">
+        Are you the best sister in the world? 😊
+    </div>
+
+    <div class="buttons">
+        <button id="yesBtn">Yes ❤️</button>
+        <button id="noBtn">No 🙈</button>
+    </div>
+
+    <footer>
+        Made with love by Manish 💕
+    </footer>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const music = document.getElementById("bgMusic");
+
+// "No" button runs away
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+// "Yes" button plays music
+yesBtn.addEventListener("click", () => {
+    music.play();
+    alert("झिकै झिकै माया तम्लै, I Love you😙");
+});
+</script>
+
+</body>
+</html>
